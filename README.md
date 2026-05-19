@@ -1,4 +1,4 @@
-# Network Analysis and Web Mining – Assignment 1
+# Network Analysis and Web Mining 
 
 Analysis of four real-world directed networks using Python and NetworkX,
 covering structural properties, centrality measures, homophily, and
