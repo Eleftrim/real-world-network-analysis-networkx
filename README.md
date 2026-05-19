@@ -2,8 +2,7 @@
 
 Analysis of four real-world directed networks using Python and NetworkX,
 covering structural properties, centrality measures, homophily, and
-weighted PageRank variants. Submitted for the Network Analysis and Web
-Mining course (MSc in AI & Data Analytics, University of Macedonia, 2024–2025).
+weighted PageRank variants. 
 
 Supervisor: Koloniari Georgia
 
